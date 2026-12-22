@@ -63,3 +63,7 @@ Questo file definisce i vincoli obbligatori per tutti gli strumenti e agenti AI 
   2. **Dettaglio delle modifiche:** spiegazione completa di cosa è stato implementato o cambiato e delle scelte tecniche adottate.
   3. **Impatti e casi limite:** eventuali effetti sugli altri moduli, dipendenze o edge case da verificare manualmente.
   4. **Esito test di regressione:** comandi eseguiti, numero di test passati/falliti ed eventuali errori o warning riscontrati.
+
+## 8. Regole Operative Git e Preparazione all'Upload
+- L'agente non deve eseguire `git commit` né `git push` in autonomia, salvo richiesta esplicita dell'utente.
+- Alla fine di ogni intervento (e per ogni eventuale operazione Git richiesta), l'agente deve sempre fornire in italiano una descrizione sintetica, chiara e comprensibile di ciò che è pronto per l'upload (es. proposta di messaggio commit con titolo e breve elenco puntato).

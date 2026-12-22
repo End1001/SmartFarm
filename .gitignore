@@ -1,0 +1,15 @@
+build/
+compile_commands.json
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+*.pdb
+*.ilk
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
